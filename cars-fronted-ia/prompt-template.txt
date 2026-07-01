@@ -1,0 +1,41 @@
+I'm building [Feature Name] for this React TypeScript project.
+
+Read these standards:
+- PROJECT_STANDARDS.md (entire file)
+- FEATURE_TEMPLATE.md for [Feature Name] Reference: https://features.md/
+
+Generate code that follows ALL standards.
+Include:
+- TypeScript interfaces with explicit types
+- Zod validation schemas
+- API service methods
+- React component with props interface
+- Error handling and loading states
+- Tailwind CSS styling only
+
+
+-------------------------
+Student asks AI: "Generate a feature to search cars"
+
+AI reads:
+1. PROJECT_STANDARDS.md → understands project structure
+2. .instructions.md → knows constraints
+3. FEATURE_TEMPLATE.md → follows pattern
+4. Example code sections → matches style
+
+AI generates:
+✅ Types in src/types/car.ts
+✅ Schema in src/schemas/car.schema.ts
+✅ Service in src/services/cars.ts
+✅ Component in src/components/SearchCars.tsx
+✅ TypeScript explicit types
+✅ Zod validation
+✅ Error handling
+✅ Tailwind styling
+✅ Loading states
+
+Student:
+- Copies code to files
+- Runs `npm run typecheck`
+- Uses CODE_REVIEW_CHECKLIST.md
+- All code follows standards automatically
